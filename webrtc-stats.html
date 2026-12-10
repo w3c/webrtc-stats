@@ -3216,6 +3216,7 @@ enum RTCStatsType {
              DOMString             localCertificateId;
              DOMString             remoteCertificateId;
              DOMString             tlsVersion;
+             unsigned short        tlsGroup;
              DOMString             dtlsCipher;
              RTCDtlsRole           dtlsRole;
              DOMString             srtpCipher;
@@ -3352,6 +3353,17 @@ enum RTCStatsType {
                   <code>ServerHello.version</code>. It is represented as four upper case
                   hexadecimal digits, representing the two
                   bytes of the version.
+                </p>
+              </dd>
+              <dt>
+                <dfn>tlsGroup</dfn> of type <span class=
+                "idlMemberType">unsigned short</span>
+              </dt>
+              <dd>
+                <p>
+                  Numeric identifier of the group used for the key exchange, as defined in the
+                  "Value" column of the IANA TLS Supported Groups registry [[!IANA-TLS-GROUPS]].
+                  Only [= map/exist =]s after DTLS negotiation is complete.
                 </p>
               </dd>
               <dt>
