@@ -67,9 +67,15 @@
         members {{RTCSentRtpStreamStats/packetsSent}}, {{RTCSentRtpStreamStats/bytesSent}}.
         </li>
         <li>For all subclasses of {{RTCRtpStreamStats}}, it MUST include {{RTCRtpStreamStats/ssrc}} and {{RTCRtpStreamStats/kind}}. When stats
-        exist for both sides of a connection, in the form of an {{RTCStatsType/"inbound-rtp"}} / {{RTCStatsType/"remote-outbound-rtp"}}
-        pair or an {{RTCStatsType/"outbound-rtp"}} / {{RTCStatsType/"remote-inbound-rtp"}} pair, the members {{RTCOutboundRtpStreamStats/remoteId}} and {{RTCRemoteOutboundRtpStreamStats/localId}} MUST
-        also be present.
+        exist for both sides of a connection, it MUST also include the following members for each pair:
+          <ul>
+            <li>For an {{RTCStatsType/"inbound-rtp"}} / {{RTCStatsType/"remote-outbound-rtp"}}
+            pair, {{RTCInboundRtpStreamStats/remoteId}} and {{RTCRemoteOutboundRtpStreamStats/localId}}.
+            </li>
+            <li>For an {{RTCStatsType/"outbound-rtp"}} / {{RTCStatsType/"remote-inbound-rtp"}}
+            pair, {{RTCOutboundRtpStreamStats/remoteId}} and {{RTCRemoteInboundRtpStreamStats/localId}}.
+            </li>
+          </ul>
         </li>
         <li>It MAY support generating other stats.
         </li>
