@@ -2220,9 +2220,9 @@ enum RTCStatsType {
                   picture. This can be used to estimate, e.g slide changes in the streamed presentation.
                 </p>
                 <p>
-                  The multiplier of 2.5 is choosen from analyzing encoded frame sizes for a sample
+                  The multiplier of 2.5 is chosen from analyzing encoded frame sizes for a sample
                   presentation using WebRTC standalone implementation. 2.5 is a reasonably large
-                  multiplier which still caused all slide change events to be identified as a huge
+                  multiplier which still caused all slide change events to be identified as huge
                   frames. It, however, produced 1.4% of false positive slide change detections
                   which is deemed reasonable.
                 </p>
@@ -4172,8 +4172,8 @@ function processStats() {
       </p>
       <p>
         For instance, the round-trip time exposed in {{RTCRemoteInboundRtpStreamStats}} can give
-        some coarse indication on how far aparts the peers are located, and thus, if one of the
-        peer's location is known, this may reveal information about the other peer.
+        some coarse indication on how far apart the peers are located, and thus, if the
+        location of one peer is known, this may reveal information about the other peer.
       </p>
       <p>
         When applied to isolated streams, media metrics may allow an application to infer some
